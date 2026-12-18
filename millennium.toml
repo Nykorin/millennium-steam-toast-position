@@ -1,0 +1,12 @@
+[plugin]
+id = "steam-toast-top"
+name = "Steam Toast Position"
+version = "0.2.0"
+author = "Nykorin"
+description = "Puts Steam's desktop notification toasts in a chosen screen corner, with pixel offsets from the edges, using Steam's own toast placement."
+
+[frontend]
+entry = "frontend/index.tsx"
+
+[compiler]
+output_path = "auto"

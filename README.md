@@ -35,6 +35,16 @@ Changes apply straight away. They are stored in Millennium's config
 
 ## Install
 
+### From a release
+
+1. Download `steam-toast-top.star` from the
+   [latest release](https://github.com/Nykorin/millennium-steam-toast-position/releases/latest).
+2. Put it in Millennium's plugins folder: on Linux `~/.local/share/millennium/plugins/`,
+   or use **Browse local files** on Millennium's **Plugins** page.
+3. Enable **Steam Toast Position** on Millennium's Plugins page.
+
+### From source
+
 Requires Millennium 3.x and [Bun](https://bun.sh).
 
 ```sh

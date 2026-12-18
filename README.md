@@ -1,5 +1,10 @@
 # Steam Toast Position
 
+> [!NOTE]
+> This plugin, including its code and this README, was written with AI assistance
+> (Claude Code). It has been tested by hand on one Linux setup; review it before
+> relying on it.
+
 A [Millennium](https://github.com/SteamClientHomebrew/Millennium) plugin that moves
 Steam's desktop notification toasts (friend online, chat messages, controller
 connected …) to the screen corner you choose, with pixel offsets from the edges.
